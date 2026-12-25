@@ -12,4 +12,6 @@
 
 <a href="https://github.com/ZombieEcki/LUMIRA"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/project-dark.svg"><img src="cards/project-light.svg" width="100%" alt="Projekt LUMIRA: MagicMirror²-System für Feuerwehrangehörige und ihre Familien. Alarm, Kalender und Familienplan auf einem Raspberry Pi."></picture></a>
 
+<picture><source media="(prefers-color-scheme: dark)" srcset="cards/private-dark.svg"><img src="cards/private-light.svg" width="100%" alt="Private Projekte: YGGDRASIL: Persönliches Portal mit dem Sprach-Agenten HUGIN und dem Heimnetz-Dashboard MIDGARD.; Concrete Homes Tycoon: Aufbauspiel rund um den Hausbau: Aufträge annehmen, Häuser bauen, Schlüssel übergeben.; KZB-Portal: Community-Portal mit Profilen, Spielzeiten, Steam-Anbindung und eigenem Discord-Bot."></picture>
+
 <picture><source media="(prefers-color-scheme: dark)" srcset="cards/push-dark.svg"><img src="cards/push-light.svg" width="100%" alt="git push origin main: Everything up-to-date"></picture>

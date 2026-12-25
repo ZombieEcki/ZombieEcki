@@ -46,6 +46,14 @@ PROJECT = ("LUMIRA", "https://github.com/ZombieEcki/LUMIRA",
            ["MagicMirror²-System für Feuerwehrangehörige und ihre Familien.",
             "Alarm, Kalender und Familienplan auf einem Raspberry Pi."],
            ["Raspberry Pi", "MagicMirror²", "Node.js"])
+PRIVATE = [  # Name, Text (höchstens 32 Zeichen je Zeile), Stichworte. Steht öffentlich im Profil!
+    ("YGGDRASIL", ["Persönliches Portal mit dem", "Sprach-Agenten HUGIN und dem", "Heimnetz-Dashboard MIDGARD."],
+     ["JavaScript", "Python"]),
+    ("Concrete Homes Tycoon", ["Aufbauspiel rund um den Hausbau:", "Aufträge annehmen, Häuser bauen,", "Schlüssel übergeben."],
+     ["C#", "Unity"]),
+    ("KZB-Portal", ["Community-Portal mit Profilen,", "Spielzeiten, Steam-Anbindung", "und eigenem Discord-Bot."],
+     ["Python", "Docker"]),
+]
 
 # ---------- Aussehen ----------
 THEMES = {
@@ -302,6 +310,16 @@ def streak(data):
     return 840, 184, "Beitragskalender: " + ", ".join(f"{de(n)} {label}" for n, label, _ in figures) + ".", out
 
 
+def pills(x, y, tags, delay):
+    out = []
+    for i, tag in enumerate(tags):
+        width = 22 + 7.3 * len(tag)
+        out.append(group("flip", delay + i * .15, rect(x + .5, y + .5, width, 23, "p", r=11)
+                         + text(x + width / 2, y + 16, tag, "s b", ' text-anchor="middle"')))
+        x += width + 8
+    return out
+
+
 def project(data):
     name, _, lines, tags = PROJECT
     out = [panel(0, 840, 176), head(20, "projects", "gh repo list --public"),
@@ -309,12 +327,18 @@ def project(data):
            text(46, 68, name, "b a", ' style="font-size:17px"'), rect(116, 54, 52, 18, "p", r=9), text(142, 67, "Public", "m", ' text-anchor="middle" style="font-size:11px"')]
     out += [rect(766 + i * 14, 56, 11, cls=f"k l{level}", delay=-i * .4) for i, level in enumerate((5, 2, 3, 4))]
     out += [group("row", .4 + i * .2, text(20, 98 + i * 21, line)) for i, line in enumerate(lines)]
-    x = 20
-    for i, tag in enumerate(["JavaScript", f"{data['project_commits']} Commits", *tags]):
-        width = 22 + 7.3 * len(tag)
-        out.append(group("flip", .8 + i * .15, rect(x + .5, 138.5, width, 23, "p", r=11) + text(x + width / 2, 154, tag, "s b", ' text-anchor="middle"')))
-        x += width + 8
+    out += pills(20, 138, ["JavaScript", f"{data['project_commits']} Commits", *tags], .8)
     return 840, 176, f"Projekt {name}: {' '.join(lines)}", out
+
+
+def private(_):
+    out = [panel(0, 840, 210), head(20, "projects", "gh repo list --private")]
+    for i, (name, lines, tags) in enumerate(PRIVATE):
+        x = 20 + i * 270
+        out += [rect(x + .5, 48.5, 259, 141, "p", r=8), text(x + 14, 74, name, "b a")]
+        out += [group("row", .3 + i * .3 + n * .12, text(x + 14, 98 + n * 18, line, "s")) for n, line in enumerate(lines)]
+        out += pills(x + 14, 154, tags, .8 + i * .3)
+    return 840, 210, "Private Projekte: " + "; ".join(f"{name}: {' '.join(lines)}" for name, lines, _ in PRIVATE), out
 
 
 def push(data):
@@ -329,7 +353,7 @@ def push(data):
 def build(data):
     (HERE / "cards").mkdir(exist_ok=True)
     readme = ["<!-- Erzeugt von build.py, Texte dort ändern. -->"]
-    for make in (hero, about, stack, stats, streak, project, push):
+    for make in (hero, about, stack, stats, streak, project, private, push):
         name = make.__name__
         w, h, alt, body = make(data)
         for theme, colors in THEMES.items():
