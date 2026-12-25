@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 228" width="840" height="228" role="img"><title>Über mich: entwickle LUMIRA weiter (Dez 2026); Self-Service-Portal für LUMIRA gebaut (Jul 2026); eigene MagicMirror-Module geschrieben (Jul 2026); LUMIRA gestartet (Jul 2026); init: GitHub-Konto angelegt (Mär 2019).</title><style>svg{--bg:#f7faff;--line:#d3e0f5;--ink:#0d1b2e;--mute:#55657d;--a:#0b57c2;--l0:#e6edf7;--l1:#c3dbfa;--l2:#8fbdf7;--l3:#1f6feb;--l4:#0b4fb3;--l5:#0a2a5e;--g1:#1f6feb;--g2:#0a2a5e;--g3:#6cb0ff;--g4:#4b5b74;--g5:#a9c4ea;--g6:#d5dde9}
+text{font:14px ui-monospace,SFMono-Regular,Menlo,Consolas,"Liberation Mono",monospace;fill:var(--ink)}
+.b{font-weight:700}.s{font-size:12px}.m{fill:var(--mute)}.a{fill:var(--a)}
+.p{fill:var(--bg);stroke:var(--line)}.o{fill:none;stroke:var(--mute);stroke-width:1.5}
+.l0{fill:var(--l0)}.l1{fill:var(--l1)}.l2{fill:var(--l2)}.l3{fill:var(--l3)}.l4{fill:var(--l4)}.l5{fill:var(--l5)}
+.g1{fill:var(--g1)}.g2{fill:var(--g2)}.g3{fill:var(--g3)}.g4{fill:var(--g4)}.g5{fill:var(--g5)}.g6{fill:var(--g6)}
+.d1{fill:#0e2d5c}.d2{fill:#134a94}.d3{fill:#1f6feb}.d4{fill:#58a6ff}.d5{fill:#cfe6ff}.d6{fill:#fff}
+.noise{opacity:0}.wire{stroke:var(--l3);stroke-width:2;stroke-dasharray:1}
+@media (prefers-reduced-motion:no-preference){
+.pop,.lit,.flip,.row,.wire,.noise{animation:pop 18s infinite backwards;transform-box:fill-box;transform-origin:center}
+.lit{animation-name:lit}.flip{animation-name:flip}.row{animation-name:row}.wire{animation-name:wire}.noise{animation-name:noise}
+.k{animation:k 1.3s infinite alternate}.eye{animation:eye 2.4s infinite alternate ease-in-out}
+}
+@keyframes pop{0%{opacity:0;transform:scale(.2)}3%,95%{opacity:1;transform:none}98%,100%{opacity:0;transform:scale(.2)}}
+@keyframes lit{0%{opacity:0;fill:var(--l5)}2%{opacity:1;fill:var(--l5)}8%,84%{opacity:1;fill:var(--l3)}86%,100%{opacity:0;fill:var(--l3)}}
+@keyframes flip{0%{opacity:0;transform:scaleX(0)}4%,95%{opacity:1;transform:none}98%,100%{opacity:0;transform:scaleX(0)}}
+@keyframes row{0%{opacity:0;transform:translateX(-12px)}4%,95%{opacity:1;transform:none}98%,100%{opacity:0}}
+@keyframes wire{0%{stroke-dashoffset:1}14%,95%{stroke-dashoffset:0}98%,100%{stroke-dashoffset:1}}
+@keyframes noise{0%,8%{opacity:1}11%,98%{opacity:0}100%{opacity:1}}
+@keyframes k{from{opacity:.15}to{opacity:1}}
+@keyframes eye{from{fill:#58a6ff}to{fill:#fff}}
+</style><rect x="0.5" y="0.5" width="839" height="227" rx="10" class="p"/><rect x="20" y="20" width="11" height="11" rx="2" class="l3"/><text x="40" y="30" class="b">about</text><text x="96.5" y="30" class="m s">git log --graph</text><path class="wire" pathLength="1" d="M31 64V200"/><rect x="25" y="58" width="12" height="12" rx="3" class="p" style="stroke:var(--l3);stroke-width:2"/><g class="row" style="animation-delay:0.30s"><text x="56" y="69"><tspan class="m">4de126c </tspan><tspan class="a">(HEAD → main) </tspan><tspan class="b">entwickle LUMIRA weiter</tspan></text><text x="820" y="69" class="m s" text-anchor="end">Dez 2026</text></g><rect x="25" y="92" width="12" height="12" rx="3" class="pop l3" style="animation-delay:0.50s"/><g class="row" style="animation-delay:0.60s"><text x="56" y="103"><tspan class="m">867d08a </tspan><tspan class="b">Self-Service-Portal für LUMIRA gebaut</tspan></text><text x="820" y="103" class="m s" text-anchor="end">Jul 2026</text></g><rect x="25" y="126" width="12" height="12" rx="3" class="pop l3" style="animation-delay:0.80s"/><g class="row" style="animation-delay:0.90s"><text x="56" y="137"><tspan class="m">0628544 </tspan><tspan class="b">eigene MagicMirror-Module geschrieben</tspan></text><text x="820" y="137" class="m s" text-anchor="end">Jul 2026</text></g><rect x="25" y="160" width="12" height="12" rx="3" class="pop l3" style="animation-delay:1.10s"/><g class="row" style="animation-delay:1.20s"><text x="56" y="171"><tspan class="m">68163a4 </tspan><tspan class="b">LUMIRA gestartet</tspan></text><text x="820" y="171" class="m s" text-anchor="end">Jul 2026</text></g><rect x="25" y="194" width="12" height="12" rx="3" class="pop l3" style="animation-delay:1.40s"/><g class="row" style="animation-delay:1.50s"><text x="56" y="205"><tspan class="m">6e32443 </tspan><tspan class="b">init: GitHub-Konto angelegt</tspan></text><text x="820" y="205" class="m s" text-anchor="end">Mär 2019</text></g></svg>
