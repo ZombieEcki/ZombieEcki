@@ -6,9 +6,9 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="cards/stack-dark.svg"><img src="cards/stack-light.svg" width="100%" alt="Stack: JavaScript, Node.js, Python, C#, PHP, Laravel, HTML, CSS, Docker, Bash, PowerShell, Raspberry Pi."></picture>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="cards/stats-dark.svg"><img src="cards/stats-light.svg" width="100%" alt="Statistik: 761 Commits, 56 aktive Tage, 26 PRs, 14 Sprachen, 11 Repos. Sprachen: JavaScript 33,6 %, Python 31,8 %, HTML 12,9 %, C# 10,4 %, CSS 5,6 %, Andere 5,7 %."></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="cards/stats-dark.svg"><img src="cards/stats-light.svg" width="100%" alt="Statistik: 767 Commits, 57 aktive Tage, 28 PRs, 14 Sprachen, 11 Repos. Sprachen: JavaScript 33,0 %, Python 32,5 %, HTML 12,9 %, C# 10,4 %, CSS 5,5 %, Andere 5,7 %."></picture>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="cards/streak-dark.svg"><img src="cards/streak-light.svg" width="100%" alt="Beitragskalender: 734 Commits in 12 Monaten, 4 Tage aktuelle Serie, 5 Tage längste Serie."></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="cards/streak-dark.svg"><img src="cards/streak-light.svg" width="100%" alt="Beitragskalender: 740 Commits in 12 Monaten, 5 Tage aktuelle Serie, 5 Tage längste Serie."></picture>
 
 <a href="https://github.com/ZombieEcki/LUMIRA"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/project-dark.svg"><img src="cards/project-light.svg" width="100%" alt="Projekt LUMIRA: MagicMirror²-System für Feuerwehrangehörige und ihre Familien. Alarm, Kalender und Familienplan auf einem Raspberry Pi."></picture></a>
 
